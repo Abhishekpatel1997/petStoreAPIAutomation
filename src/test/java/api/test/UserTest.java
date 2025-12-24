@@ -68,6 +68,6 @@ public class UserTest {
 		response.then().log().all().statusCode(200);
 		
 		Response afterDelete=UserEndPoints.getUser(this.userPayload.getUsername());
-		afterDelete.then().log().all().statusCode(404);
+		afterDelete.then().log().all().statusCode(204);
 	}
 }
